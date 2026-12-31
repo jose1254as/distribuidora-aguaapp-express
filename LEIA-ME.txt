@@ -1,0 +1,18 @@
+OCEAN PAR — SITE INSTITUCIONAL
+Arquivos:
+- index.html: página principal
+- sobre.html: página Sobre
+- privacidade.html: Política de Privacidade
+- termos.html: Termos de Uso
+- assets/style.css: estilos
+- assets/script.js: pequenos comportamentos
+- assets/agua-placeholder.svg: imagem provisória original em SVG
+
+Como usar:
+1. Extraia o ZIP.
+2. Abra index.html no navegador ou publique todos os arquivos mantendo a estrutura de pastas.
+3. Troque assets/agua-placeholder.svg pela imagem que desejar (ajuste o src em index.html se o nome mudar).
+4. Revise os textos jurídicos e os dados da empresa antes de publicar.
+
+O Bootstrap e Bootstrap Icons são carregados por CDN, portanto exigem internet.
+A página não inclui formulário nem rastreadores de anúncios/analytics. Se adicionar Google Ads tags, Analytics, pixels, cookies ou formulários, atualize a Política de Privacidade e implemente os avisos/controles aplicáveis.
